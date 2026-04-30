@@ -371,14 +371,20 @@ a {
 }
 .btn {
   border: 0;
-  background: var(--blue);
+  background: #3971b1;
   color: #fff;
   font-family: "Museo Slab", serif;
-  font-weight: 500;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
   font-size: 12px;
+  line-height: 14px;
   letter-spacing: 0.08em;
   padding: 10px 34px;
   cursor: pointer;
+}
+.btn:hover {
+  background: #3971b1;
 }
 .btn--block {
   width: 100%;
@@ -390,6 +396,13 @@ a {
 }
 .btn.btn-secondary {
   padding: 10px 26px;
+  background: #3971b1;
+  font-size: 12px;
+  line-height: 14px;
+  font-family: "Museo Slab", serif;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
 }
 
 /* Right column */
@@ -639,7 +652,7 @@ a {
 @media (min-width: 761px) {
   .footer-bottom {
     display: grid;
-    grid-template-columns: 1fr auto 1fr auto;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
   }
   .footer-meta {
@@ -652,6 +665,7 @@ a {
     justify-self: end;
   }
   .footer-toplink {
+    align-self: end;
     justify-self: end;
   }
 }
@@ -735,6 +749,9 @@ a {
     border-radius: 0;
     aspect-ratio: auto;
     height: 520px;
+    /* full-bleed to viewport right (no right gutter space) */
+    width: calc(100% + max(24px, (100vw - var(--container)) / 2));
+    margin-right: calc(0px - max(24px, (100vw - var(--container)) / 2));
   }
   .map-img {
     opacity: 1;
@@ -744,8 +761,18 @@ a {
 /* Desktop: make the map feel full-bleed on the right */
 @media (min-width: 981px) {
   .map-card {
-    width: calc(100% + max(0px, (100vw - var(--container)) / 2));
-    margin-right: calc(0px - max(0px, (100vw - var(--container)) / 2));
+    width: calc(100% + max(24px, (100vw - var(--container)) / 2));
+    margin-right: calc(0px - max(24px, (100vw - var(--container)) / 2));
+  }
+}
+
+/* Large desktop: avoid slight bottom crop */
+@media (min-width: 1226px) {
+  .map-card {
+    height: 560px;
+  }
+  .map-img {
+    object-position: 50% 55%;
   }
 }
 
@@ -753,8 +780,8 @@ a {
 @media (min-width: 981px) and (max-width: 1225px) {
   .map-card {
     /* keep full-bleed so no right-side white gap */
-    width: calc(100% + max(0px, (100vw - var(--container)) / 2));
-    margin-right: calc(0px - max(0px, (100vw - var(--container)) / 2));
+    width: calc(100% + max(24px, (100vw - var(--container)) / 2));
+    margin-right: calc(0px - max(24px, (100vw - var(--container)) / 2));
     height: clamp(420px, 44vw, 520px);
   }
 }
