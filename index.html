@@ -9,6 +9,7 @@
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- Header / Primary navigation -->
     <header class="site-header">
       <div class="container header-inner">
         <a class="logo" href="#" aria-label="Home">
@@ -41,8 +42,10 @@
     </header>
 
     <main id="main">
+      <!-- Contact hero -->
       <section class="contact-hero">
         <div class="container contact-grid">
+          <!-- Left column: heading + enquiry form modal used instead) -->
           <div class="contact-left">
             <h1 class="page-title">Contact Us</h1>
             <p class="page-lede">
@@ -56,6 +59,7 @@
               >Send us an Enquiry</a
             >
 
+            <!-- Desktop enquiry form -->
             <form
               id="enquiry"
               class="enquiry-form"
@@ -157,6 +161,7 @@
             </form>
           </div>
 
+          <!-- Right column: map + desktop contact info blocks -->
           <div class="contact-right">
             <div class="map-card" aria-label="Map">
               <img class="map-img" src="./assets/img/map.png" alt="" />
@@ -175,6 +180,7 @@
               </div>
             </div>
 
+            <!-- Right-side info (desktop/tablet). Mobile uses the map overlay above. -->
             <div class="contact-info">
               <div class="desktop-intro">
                 <p class="info-text">
@@ -226,6 +232,7 @@
       </section>
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
       <div class="container footer-top">
         <div class="footer-col footer-brand">
@@ -245,6 +252,7 @@
           <a href="#">Disclaimer</a>
         </div>
 
+        <!-- Footer newsletter -->
         <div class="footer-col footer-newsletter">
           <h3 class="footer-title">Get the latest news</h3>
           <form class="newsletter" action="#" method="post">
@@ -259,6 +267,7 @@
           </form>
         </div>
 
+        <!-- "To the top" (desktop/tablet). Hidden on mobile. -->
         <div class="footer-col footer-toplink">
           <a class="to-top" href="#top" aria-label="To the top">
             <img
@@ -290,6 +299,7 @@
       </div>
     </footer>
 
+    <!-- Mobile-only enquiry modal (opened from "Send us an Enquiry") -->
     <div
       class="modal"
       id="enquiry-modal"

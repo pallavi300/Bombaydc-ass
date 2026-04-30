@@ -1,3 +1,4 @@
+// Mobile nav: open/close hamburger menu + close on outside click
 (() => {
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector("#site-nav");
@@ -32,6 +33,7 @@
   });
 })();
 
+// Header scroll behavior: hide on scroll down, show on scroll up
 (() => {
   const header = document.querySelector(".site-header");
   if (!(header instanceof HTMLElement)) return;
@@ -88,6 +90,7 @@
   );
 })();
 
+// Mobile enquiry modal: open from CTA, close via backdrop/close/ESC
 (() => {
   const modal = document.querySelector("#enquiry-modal");
   if (!(modal instanceof HTMLElement)) return;
@@ -135,6 +138,7 @@
   });
 })();
 
+// Custom dropdowns: Query Type + dependent Project field (in both forms)
 (() => {
   const dropdowns = Array.from(document.querySelectorAll("[data-dropdown]"));
   if (dropdowns.length === 0) return;
@@ -227,6 +231,7 @@
   });
 })();
 
+// Dropdown bootstrapping: store placeholder text for reset logic
 (() => {
   // ensure placeholders are stored
   document.querySelectorAll("[data-dropdown]").forEach((dd) => {
