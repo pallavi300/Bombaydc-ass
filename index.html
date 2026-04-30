@@ -93,15 +93,63 @@
                 />
               </label>
 
-              <label class="field select-field">
+              <div class="field dropdown" data-dropdown="queryType">
                 <span class="sr-only">Query Type</span>
-                <select name="queryType" aria-label="Query Type" required>
-                  <option value="" selected disabled>Query Type</option>
-                  <option value="sales">Sales Enquiry</option>
-                  <option value="redevelopment">Redevelopment Centre</option>
-                  <option value="other">Other</option>
-                </select>
-              </label>
+                <input type="hidden" name="queryType" required />
+                <button class="dropdown__button" type="button" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="dropdown__value dropdown__placeholder">Query Type</span>
+                  <span class="dropdown__chev" aria-hidden="true"></span>
+                </button>
+                <div class="dropdown__panel" role="listbox" aria-label="Query Type">
+                  <button class="dropdown__option" type="button" role="option" data-value="projects">
+                    <span>Projects</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="media">
+                    <span>Media</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="career">
+                    <span>Career</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="field dropdown project-field is-hidden" data-dropdown="project">
+                <span class="sr-only">Select Project</span>
+                <input type="hidden" name="project" />
+                <button class="dropdown__button" type="button" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="dropdown__value dropdown__placeholder">Select Project</span>
+                  <span class="dropdown__chev" aria-hidden="true"></span>
+                </button>
+                <div class="dropdown__panel" role="listbox" aria-label="Select Project">
+                  <button class="dropdown__option" type="button" role="option" data-value="project-1">
+                    <span>Project 1</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="project-2">
+                    <span>Project 2</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="project-3">
+                    <span>Project 3</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="project-4">
+                    <span>Project 4</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="project-5">
+                    <span>Project 5</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                  <button class="dropdown__option" type="button" role="option" data-value="project-6">
+                    <span>Project 6</span>
+                    <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
 
               <div class="form-actions">
                 <button class="btn" type="submit">Send</button>
@@ -112,7 +160,7 @@
           <div class="contact-right">
             <div class="map-card" aria-label="Map">
               <img class="map-img" src="./assets/img/map.png" alt="" />
-              <div class="map-pin" aria-hidden="true"></div>
+              <img class="map-pin" src="./assets/img/mappin.svg" alt="" aria-hidden="true" />
 
               <div class="map-overlay" aria-hidden="true">
                 <p class="map-overlay-text">
@@ -211,17 +259,6 @@
           </form>
         </div>
 
-        <div class="footer-col footer-toplink">
-          <a class="to-top" href="#top" aria-label="To the top">
-            <img
-              src="./assets/img/toparrow.svg"
-              alt=""
-              width="45"
-              height="45"
-            />
-            <span>To the top</span>
-          </a>
-        </div>
       </div>
 
       <div class="container footer-bottom">
@@ -236,6 +273,18 @@
             src="./assets/img/socialmediaiconsgroup.svg"
             alt="Social media icons"
           />
+        </div>
+
+        <div class="footer-col footer-toplink">
+          <a class="to-top" href="#top" aria-label="To the top">
+            <img
+              src="./assets/img/toparrow.svg"
+              alt=""
+              width="45"
+              height="45"
+            />
+            <span>To the top</span>
+          </a>
         </div>
 
         <div class="footer-copy">© copyrights 2019</div>
@@ -298,15 +347,63 @@
             />
           </label>
 
-          <label class="field select-field">
+          <div class="field dropdown" data-dropdown="queryType">
             <span class="sr-only">Query Type</span>
-            <select name="queryType" aria-label="Query Type" required>
-              <option value="" selected disabled>Query Type</option>
-              <option value="sales">Sales Enquiry</option>
-              <option value="redevelopment">Redevelopment Centre</option>
-              <option value="other">Other</option>
-            </select>
-          </label>
+            <input type="hidden" name="queryType" required />
+            <button class="dropdown__button" type="button" aria-haspopup="listbox" aria-expanded="false">
+              <span class="dropdown__value dropdown__placeholder">Query Type</span>
+              <span class="dropdown__chev" aria-hidden="true"></span>
+            </button>
+            <div class="dropdown__panel" role="listbox" aria-label="Query Type">
+              <button class="dropdown__option" type="button" role="option" data-value="projects">
+                <span>Projects</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="media">
+                <span>Media</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="career">
+                <span>Career</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+
+          <div class="field dropdown project-field is-hidden" data-dropdown="project">
+            <span class="sr-only">Select Project</span>
+            <input type="hidden" name="project" />
+            <button class="dropdown__button" type="button" aria-haspopup="listbox" aria-expanded="false">
+              <span class="dropdown__value dropdown__placeholder">Select Project</span>
+              <span class="dropdown__chev" aria-hidden="true"></span>
+            </button>
+            <div class="dropdown__panel" role="listbox" aria-label="Select Project">
+              <button class="dropdown__option" type="button" role="option" data-value="project-1">
+                <span>Project 1</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="project-2">
+                <span>Project 2</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="project-3">
+                <span>Project 3</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="project-4">
+                <span>Project 4</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="project-5">
+                <span>Project 5</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+              <button class="dropdown__option" type="button" role="option" data-value="project-6">
+                <span>Project 6</span>
+                <img class="dropdown__check" src="./assets/img/selected.svg" alt="" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
 
           <div class="form-actions form-actions--full">
             <button class="btn btn--block" type="submit">Send</button>
